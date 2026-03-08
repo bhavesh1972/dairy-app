@@ -1,0 +1,14 @@
+{
+  "name": "Shri Ganesh Dudh Dairy",
+  "short_name": "Ganesh Dairy",
+  "description": "Daily milk delivery & billing management",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a2e44",
+  "theme_color": "#0b6e72",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/logo.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
